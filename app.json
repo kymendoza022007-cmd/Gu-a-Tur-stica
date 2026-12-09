@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "0ea049a3-ba78-4043-8ad3-ca3f18f130b2"
+      }
+    },
+    "android": {
+      "package": "com.karen_mendoza.guiaturisticaapi"
+    }
+  }
+}
