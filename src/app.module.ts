@@ -2,6 +2,7 @@ import { Module } from '@nestjs/common';
 import { ConfigModule } from '@nestjs/config';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { AuthModule } from './auth/auth.module';
+import { TurismoModule } from './turismo/turismo.module';
 
 @Module({
   imports: [
@@ -30,6 +31,8 @@ import { AuthModule } from './auth/auth.module';
       retryAttempts: 2,
       retryDelay: 2000,
     }),
+    AuthModule,
+    TurismoModule,
   ],
 })
 export class AppModule {}
